@@ -1,4 +1,4 @@
-##Some examples of what our game looks like, with different graphs and cases
+## Some examples of what our game looks like, with different graphs and cases
 
 
 ### Case 15:
